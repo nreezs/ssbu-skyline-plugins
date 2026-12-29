@@ -1,0 +1,9 @@
+display_name = "Quick Select"
+authors = "nreezs, Claude"
+version = "0.1"
+description = """
+A slightly faster cursor on the character select, and Smash opens the character select at once: 3 stocks, 10 minutes, no items.
+To get the rules screen back (or skip it again): point at the yellow bar at the top of the character select and press Y.
+Back from the character select also opens the rules, for one time. Speed, stocks and minutes: config/quick_select/quick_select.ini.
+PC port only.
+"""

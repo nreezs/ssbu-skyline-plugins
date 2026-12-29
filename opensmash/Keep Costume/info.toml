@@ -1,0 +1,7 @@
+display_name = "Keep Costume"
+authors ="nreezs"
+version = "1.0"
+category = "Misc"
+description = """After a match, the character select also remembers added costumes. The game itself only remembers the original eight.
+
+OpenSmash (PC) only."""

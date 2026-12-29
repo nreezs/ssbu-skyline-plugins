@@ -1,0 +1,4 @@
+display_name = "Character First"
+authors = "nreezs, Claude"
+version = "0.1"
+description = "Regular Smash: choose characters first, then the stage. PC port only."

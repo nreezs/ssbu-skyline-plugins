@@ -1,0 +1,199 @@
+; Random Plus groups. In random_plus.ini or with L / R in the X menu, a list can name a group with @:
+;   PETER.fighters = @Melee+, -@Shotos, Krystal
+; Each group is [its name] then a list written as in random_plus.ini: names, "-name" to leave one out, "@Group" for
+; another group, "all" for everyone. Add your own groups at the end ("[My mains]"). Fighter names as in your_fighters.txt.
+; Miis are not fighters here: "@Miis" (or "none") with no fighter gives a Mii every time.
+
+; ---- by the game they first came in --------------------------------------------------------------------------
+[Smash 64]
+Mario, Donkey Kong, Link, Samus, Yoshi, Kirby, Fox, Pikachu, Luigi, Ness, Captain Falcon, Jigglypuff
+
+[Melee]
+Peach, Bowser, Ice Climbers, Sheik, Zelda, Dr. Mario, Pichu, Falco, Marth, Young Link, Ganondorf, Mewtwo, Roy, Mr. Game & Watch
+
+[Melee+]
+@Smash 64, @Melee
+
+[Brawl]
+Meta Knight, Pit, Zero Suit Samus, Wario, Snake, Ike, Pokémon Trainer, Diddy Kong, Lucas, Sonic, King Dedede, Olimar,
+Lucario, R.O.B., Toon Link, Wolf
+
+[Brawl+]
+@Melee+, @Brawl
+
+[Smash4]
+Villager, Mega Man, Wii Fit Trainer, Rosalina & Luma, Little Mac, Greninja, Palutena, PAC-MAN, Robin, Shulk, Bowser Jr.,
+Duck Hunt, Lucina, Dark Pit, Ryu, Cloud, Corrin, Bayonetta
+
+[Smash4+]
+@Brawl+, @Smash4
+
+[Ultimate]
+Inkling, Ridley, Simon, Richter, King K. Rool, Isabelle, Incineroar, Daisy, Chrom, Dark Samus, Ken
+
+[Ultimate+]
+@Smash4+, @Ultimate
+
+[DLC]
+Piranha Plant, @Fighters Pass 1, @Fighters Pass 2
+
+[Fighters Pass 1]
+Joker, Hero, Banjo & Kazooie, Terry, Byleth
+
+[Fighters Pass 2]
+Min Min, Steve, Sephiroth, Pyra/Mythra, Kazuya, Sora
+
+[Custom]
+all, -@Ultimate+, -@DLC
+
+[Miis]
+none
+
+; ---- styles and roles ----------------------------------------------------------------------------------------------
+[Shotos]
+Ryu, Ken, Terry, Kazuya, Bayonetta, Sakura
+
+[Echoes]
+Daisy, Lucina, Dark Pit, Dark Samus, Richter, Ken, Chrom
+
+[Swordfighters]
+Link, Young Link, Toon Link, Marth, Roy, Ike, Lucina, Chrom, Corrin, Robin, Meta Knight, Pit, Dark Pit, Shulk, Cloud,
+Hero, Byleth, Sephiroth, Pyra/Mythra, Sora
+
+[Heavyweights]
+Bowser, King K. Rool, Donkey Kong, Ganondorf, King Dedede, Ridley, Incineroar
+
+[Third-party]
+Snake, Sonic, Mega Man, PAC-MAN, Ryu, Ken, Cloud, Bayonetta, Simon, Richter, Joker, Hero, Banjo & Kazooie, Terry,
+Steve, Sephiroth, Kazuya, Sora
+
+[Starters]
+Mario, Donkey Kong, Link, Samus, Yoshi, Kirby, Fox, Pikachu
+
+[Villains]
+Bowser, Bowser Jr., Ganondorf, King K. Rool, Ridley, Dark Samus, Wolf, Wario, Mewtwo, Sephiroth
+
+; Fighters that are the only one of their series in the base game (Ultimate and its DLC).
+[Monoseries]
+Yoshi, Captain Falcon, Ice Climbers, Mr. Game & Watch, Wario, Snake, Sonic, Olimar, R.O.B., Mega Man, Wii Fit Trainer,
+Little Mac, PAC-MAN, Duck Hunt, Bayonetta, Inkling, Joker, Hero, Banjo & Kazooie, Terry, Min Min, Steve, Kazuya, Sora
+
+; ---- by series (custom fighters of this setup are added where their series is clear) -------------------------------
+[Super Mario]
+Mario, Luigi, Peach, Daisy, Bowser, Dr. Mario, Rosalina & Luma, Bowser Jr., Piranha Plant, Waluigi, Paper Mario, Goomba,
+Kamek, Thwomp
+
+[Donkey Kong]
+Donkey Kong, Diddy Kong, King K. Rool, Funky Kong
+
+[The Legend of Zelda]
+Link, Zelda, Sheik, Young Link, Ganondorf, Toon Link, Hilda
+
+[Metroid]
+Samus, Zero Suit Samus, Dark Samus, Ridley
+
+[Yoshi]
+Yoshi
+
+[Kirby]
+Kirby, Meta Knight, King Dedede, Bandana Dee, Magolor
+
+[Star Fox]
+Fox, Falco, Wolf, Krystal
+
+[Pokémon]
+Pikachu, Jigglypuff, Mewtwo, Pichu, Pokémon Trainer, Lucario, Greninja, Incineroar, Blaziken, Decidueye, Raichu,
+Electivire, Zeraora, Shadow Mewtwo
+
+[EarthBound]
+Ness, Lucas, Ninten, Masked Man
+
+[F-Zero]
+Captain Falcon, Blood Falcon
+
+[Ice Climber]
+Ice Climbers
+
+[Fire Emblem]
+Marth, Roy, Ike, Robin, Lucina, Chrom, Corrin, Byleth, Black Knight
+
+[Game & Watch]
+Mr. Game & Watch
+
+[Kid Icarus]
+Pit, Palutena, Dark Pit, Phosphora
+
+[Wario]
+Wario, Metal Wario
+
+[Metal Gear]
+Snake
+
+[Sonic the Hedgehog]
+Sonic, Tails, Knuckles, Shadow
+
+[Pikmin]
+Olimar
+
+[R.O.B.]
+R.O.B.
+
+[Animal Crossing]
+Villager, Isabelle
+
+[Mega Man]
+Mega Man, X
+
+[Wii Fit]
+Wii Fit Trainer
+
+[Punch-Out!!]
+Little Mac
+
+[PAC-MAN]
+PAC-MAN
+
+[Xenoblade Chronicles]
+Shulk, Pyra/Mythra
+
+[Duck Hunt]
+Duck Hunt
+
+[Street Fighter]
+Ryu, Ken, Sakura
+
+[Final Fantasy]
+Cloud, Sephiroth
+
+[Bayonetta]
+Bayonetta
+
+[Splatoon]
+Inkling
+
+[Castlevania]
+Simon, Richter, Alucard
+
+[Persona]
+Joker
+
+[Dragon Quest]
+Hero
+
+[Banjo-Kazooie]
+Banjo & Kazooie
+
+[Fatal Fury]
+Terry
+
+[ARMS]
+Min Min
+
+[Minecraft]
+Steve
+
+[Tekken]
+Kazuya
+
+[Kingdom Hearts]
+Sora

@@ -1,0 +1,9 @@
+display_name = "Stock Squad"
+authors = "nreezs, Claude"
+version = "0.1"
+description = """
+A different character on each stock, up to five per player, in regular Smash with stock rules (offline).
+On the character select: put your token on a character, press X to add it and take the token back, then pick the next one.
+Put the token down on your last character and start. Y (token down) takes the last added one out again.
+PC port only.
+"""

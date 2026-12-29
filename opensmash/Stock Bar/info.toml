@@ -1,0 +1,8 @@
+display_name = "Stock Bar"
+authors = "nreezs, Claude"
+version = "0.1"
+description = """
+Change the number of stocks on the character select, without going back to the rules (regular Smash with a stock rule).
+The yellow bar at the top shows the stocks. Point at it: L for one fewer, R for one more (hold to keep going), 1 to 99.
+It changes the current rules only, not your saved ruleset. PC port only.
+"""

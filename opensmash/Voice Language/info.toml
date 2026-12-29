@@ -1,0 +1,9 @@
+display_name = "Voice Language"
+authors ="nreezs"
+version = "1.2"
+category = "Misc"
+description = """Changes the language of a fighter's battle voice, for every fighter the game has several recordings of (35 of them).
+On the character select, hold your token over the fighter and press Y. Marth and Roy start in Japanese, everyone else in English.
+Most have English and Japanese; Sonic, Lucario, Wii Fit Trainer and Pokemon Trainer also French, Spanish, German and Italian;
+Jigglypuff, Greninja and Incineroar also French and German. Saved in config/voice_language/voice_language.ini.
+OpenSmash (PC) only."""

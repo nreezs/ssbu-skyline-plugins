@@ -1,0 +1,10 @@
+display_name = "Random Plus"
+authors = "nreezs, Claude"
+version = "0.5.1"
+description = """
+Random can give a Mii, or a Random Mii made on the spot, and each player chooses what their Random may give: single
+fighters or whole groups, kept per name tag (X on the character select). Stage Random follows a list too, and in online
+Battle Arenas the players' stage lists decide the stage of each match. The host picks whose list counts in the lobby:
+Y for the rules, then L / R (take turns, loser picks, random player, or the game's own way). PC port only.
+Settings and groups: config/random_plus in the OpenSmash folder.
+"""

@@ -1,0 +1,4 @@
+display_name = "Arena Fighter Change"
+authors = "nreezs, Claude"
+version = "0.2"
+description = "Battle Arenas: Change Fighter and Change Preferred Stage no longer take you out of the ring. You keep your place, and the match waits until you are back. Everyone in the arena should have it."
