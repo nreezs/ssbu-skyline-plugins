@@ -1,0 +1,157 @@
+; Random Plus: stage groups, for the stage lines of random_plus.ini ("stages = @Legal", "nreezs.stages = @Melee+, -Temple").
+; [Group name], then its list on one or more lines, as in random_plus.ini:
+;   a stage's name ("Pac-Land": all of its forms), a name with a form ("Pac-Land (Battlefield)", "Pac-Land (Omega)",
+;   "Pac-Land (Normal)"), "-" before an entry to leave it out, "@Another group", "all", "custom" (stages mods add),
+;   "all (Omega)" (every stage in one form). Capitals and accents don't matter.
+; Edit freely: these are suggestions. A group named here can be used in another group.
+
+; ---- by the game a stage first came in -------------------------------------------------------------------------
+[Smash 64]
+Peach's Castle, Kongo Jungle, Hyrule Castle, Super Happy Tree, Dream Land, Saffron City, Mushroom Kingdom
+
+[Melee]
+Battlefield, Final Destination, Princess Peach's Castle, Rainbow Cruise, Kongo Falls, Jungle Japes, Great Bay, Temple,
+Brinstar, Brinstar Depths, Yoshi's Island (Melee), Yoshi's Story, Fountain of Dreams, Green Greens, Corneria, Venom,
+Pokemon Stadium, Onett, Fourside, Mushroom Kingdom II, Big Blue
+
+[Melee+]
+@Smash 64, @Melee
+
+[Brawl]
+Delfino Plaza, Mushroomy Kingdom, Figure-8 Circuit, WarioWare\, Inc., Bridge of Eldin, Norfair, Frigate Orpheon,
+Yoshi's Island, Halberd, Lylat Cruise, Pokemon Stadium 2, Spear Pillar, Port Town Aero Dive, Castle Siege,
+Distant Planet, Smashville, New Pork City, Summit, Skyworld, Shadow Moses Island, Luigi's Mansion, Pirate Ship,
+75 m, Mario Bros., Hanenbow, Green Hill Zone
+
+[Brawl+]
+@Melee+, @Brawl
+
+[Smash4]
+3D Land, Golden Plains, Paper Mario, Mushroom Kingdom U, Mario Galaxy, Mario Circuit, Gerudo Valley, Spirit Train,
+Skyloft, Dream Land GB, The Great Cave Offensive, Unova Pokemon League, Prism Tower, Kalos Pokemon League,
+Mute City SNES, Magicant, Arena Ferox, Coliseum, Reset Bomb Forest, Palutena's Temple, Tortimer Island, Town and City,
+Balloon Fight, Living Room, Find Mii, Tomodachi Life, PictoChat 2, Flat Zone X, Gamer, Garden of Hope, Wii Fit Studio,
+Boxing Ring, Gaur Plain, Duck Hunt, Wrecking Crew, Pilotwings, Wuhu Island, Windy Hill Zone, Wily Castle, Pac-Land,
+Super Mario Maker, Suzaku Castle, Midgar, Umbra Clock Tower
+
+[Smash4+]
+@Brawl+, @Smash4
+
+[Ultimate]
+Small Battlefield, Big Battlefield, New Donk City Hall, Great Plateau Tower, Moray Towers, Dracula's Castle
+
+[DLC]
+Mementos, Yggdrasil's Altar, Spiral Mountain, King of Fighters Stadium, Garreg Mach Monastery, Spring Stadium,
+Minecraft World, Northern Cave, Cloud Sea of Alrest, Mishima Dojo, Hollow Bastion
+
+[Ultimate+]
+@Smash4+, @Ultimate
+
+[Custom]
+custom
+
+; ---- what a stage is like ------------------------------------------------------------------------------------------
+; Gimmicky: things happen that make it hard to just fight (hazards, stage changes, odd rules).
+[Gimmicky]
+75 m, Mario Bros., Pac-Land, Flat Zone X, Hanenbow, PictoChat 2, Wrecking Crew, Mushroomy Kingdom, Big Blue,
+Port Town Aero Dive, Mute City SNES, Rainbow Cruise, Brinstar, Brinstar Depths, Norfair, Summit,
+Paper Mario, Spirit Train, Pirate Ship, Mario Circuit, Figure-8 Circuit, Onett, Fourside, WarioWare\, Inc., Gamer,
+Living Room, Find Mii, Tomodachi Life, Balloon Fight, Mushroom Kingdom U, Super Mario Maker, Wuhu Island, Pilotwings,
+Spear Pillar, Distant Planet, Garden of Hope, Reset Bomb Forest, Magicant, Saffron City,
+Golden Plains, Mishima Dojo, Minecraft World, Spring Stadium, Northern Cave, Duck Hunt
+
+; Big: too big for an even fight.
+[Big]
+The Great Cave Offensive, Palutena's Temple, Temple, New Pork City, Hyrule Castle, Bridge of Eldin, Gaur Plain,
+Great Plateau Tower, Moray Towers, Kongo Falls, Dracula's Castle, Pirate Ship, Big Battlefield, Hollow Bastion,
+Skyworld, Garreg Mach Monastery
+
+; Movement: the stage moves, scrolls or carries you.
+[Movement]
+Golden Plains, Pac-Land, Rainbow Cruise, Mushroomy Kingdom, Big Blue, Port Town Aero Dive, Mute City SNES,
+Summit, Delfino Plaza, Wuhu Island, Pilotwings, Paper Mario, Spirit Train, Super Mario Maker, Mushroom Kingdom U,
+Halberd, Lylat Cruise, Pirate Ship, Mario Circuit, Figure-8 Circuit, Jungle Japes, Distant Planet, Corneria
+
+; The usual tournament stages.
+[Legal]
+Battlefield, Small Battlefield, Final Destination, Pokemon Stadium 2, Smashville, Town and City,
+Kalos Pokemon League, Hollow Bastion, Yoshi's Story, Lylat Cruise
+
+; ---- by form -----------------------------------------------------------------------------------------------------
+[Normal forms]
+all (Normal)
+
+[Battlefield forms]
+all (Battlefield)
+
+[Omega forms]
+all (Omega)
+
+; ---- by series ---------------------------------------------------------------------------------------------------
+[Super Mario]
+Peach's Castle, Mushroom Kingdom, Princess Peach's Castle, Rainbow Cruise, Mushroom Kingdom II, Delfino Plaza,
+Mushroomy Kingdom, Figure-8 Circuit, Luigi's Mansion, Mario Bros., 3D Land, Golden Plains, Paper Mario,
+Mushroom Kingdom U, Mario Galaxy, Mario Circuit, Super Mario Maker, New Donk City Hall, Thwomp's Palace
+
+[Donkey Kong]
+Kongo Jungle, Kongo Falls, Jungle Japes, 75 m
+
+[The Legend of Zelda]
+Hyrule Castle, Great Bay, Temple, Bridge of Eldin, Pirate Ship, Gerudo Valley, Spirit Train, Skyloft, Great Plateau Tower
+
+[Metroid]
+Brinstar, Brinstar Depths, Norfair, Frigate Orpheon
+
+[Yoshi]
+Super Happy Tree, Yoshi's Island (Melee), Yoshi's Story, Yoshi's Island
+
+[Kirby]
+Dream Land, Fountain of Dreams, Green Greens, Halberd, Dream Land GB, The Great Cave Offensive
+
+[Star Fox]
+Corneria, Venom, Lylat Cruise
+
+[Pokemon]
+Saffron City, Pokemon Stadium, Pokemon Stadium 2, Spear Pillar, Unova Pokemon League, Prism Tower, Kalos Pokemon League
+
+[EarthBound]
+Onett, Fourside, New Pork City, Magicant
+
+[F-Zero]
+Big Blue, Port Town Aero Dive, Mute City SNES
+
+[Fire Emblem]
+Castle Siege, Arena Ferox, Coliseum, Garreg Mach Monastery
+
+[Kid Icarus]
+Skyworld, Reset Bomb Forest, Palutena's Temple
+
+[Animal Crossing]
+Smashville, Tortimer Island, Town and City
+
+[Pikmin]
+Distant Planet, Garden of Hope
+
+[Wario]
+WarioWare\, Inc., Gamer
+
+[Xenoblade Chronicles]
+Gaur Plain, Cloud Sea of Alrest
+
+[Sonic the Hedgehog]
+Green Hill Zone, Windy Hill Zone
+
+[Final Fantasy]
+Midgar, Northern Cave
+
+[Third-party]
+Shadow Moses Island, Green Hill Zone, Windy Hill Zone, Wily Castle, Pac-Land, Suzaku Castle, Midgar, Umbra Clock Tower,
+Dracula's Castle, Mementos, Yggdrasil's Altar, Spiral Mountain, King of Fighters Stadium, Minecraft World,
+Northern Cave, Mishima Dojo, Hollow Bastion
+
+; Only one stage for their series.
+[Monoseries]
+Summit, Shadow Moses Island, Hanenbow, Living Room, Find Mii, Tomodachi Life, PictoChat 2, Flat Zone X, Balloon Fight,
+Wii Fit Studio, Boxing Ring, Duck Hunt, Wrecking Crew, Pilotwings, Wuhu Island, Wily Castle, Pac-Land, Suzaku Castle,
+Umbra Clock Tower, Moray Towers, Dracula's Castle, Mementos, Yggdrasil's Altar, Spiral Mountain,
+King of Fighters Stadium, Spring Stadium, Minecraft World, Mishima Dojo, Hollow Bastion
